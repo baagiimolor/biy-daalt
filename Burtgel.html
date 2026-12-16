@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FitZone: Бүртгэл</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="images/logo.jpg" alt="FitZone">
+    <nav>
+        <a href="Home.html">НҮҮР</a>
+        <a href="Hotolbor.html">ХӨТӨЛБӨР</a>
+        <a href="Dasgaljuulgc.html">ДАСГАЛЖУУЛАГЧИД</a>
+        <a href="Gishuunclel.html" aria-current="page">ГИШҮҮНЧЛЭЛ</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2 class="title">Гишүүнчлэлийн бүртгэл</h2>
+    <p class="sub">Сонгосон багцдаа бүртгүүлэхийн тулд мэдээллээ бөглөнө үү.</p>
+    <div class="two">
+      <form class="card" action="Done.html">
+        <h3>Холбоо барих мэдээлэл</h3>
+        <label for="name">Овог, нэр</label>
+        <input id="name" name="name" required placeholder="Овог, нэрээ оруулна уу">
+        <label for="phone">Утасны дугаар</label>
+        <input id="phone" name="phone" required inputmode="tel" placeholder="Жишээ: 9911 2233">
+        <button class="btn">ХҮСЭЛТ ИЛГЭЭХ</button>
+        <small>Энэ алхамд төлбөр төлөхгүй.</small>
+      </form>
+      <aside class="card">
+        <small>СОНГОСОН БАГЦ</small>
+        <h3>1 сарын эрх</h3>
+        <p>Том хүн · <b>300,000₮</b></p>
+        <p>Бүх заал<br>Зөвлөгөө<br>Шуршуур</p>
+      </aside>
+    </div>
+    <a class="back" href="Gishuunclel.html">← Гишүүнчлэлийн багцууд руу буцах</a>
+  </main>
+
+</body>
+</html>

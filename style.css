@@ -59,25 +59,7 @@ nav a,
     cursor: pointer;
 }
 
-main > section {
-    display: none;
-}
-
-main > section:target {
-    display: block;
-}
-
-main:not(:has(section:target)) > #home {
-    display: block;
-}
-
-body:not(:has(section:target)) nav a[href="#home"],
-body:has(#home:target) nav a[href="#home"],
-body:has(#program:target) nav a[href="#program"],
-body:has(#trainers:target) nav a[href="#trainers"],
-body:has(#plans:target) nav a[href="#plans"],
-body:has(#register:target) nav a[href="#plans"],
-body:has(#done:target) nav a[href="#plans"] {
+nav a[aria-current="page"] {
     background: #8cff00;
     color: #000;
 }
@@ -189,7 +171,7 @@ figure img {
 figcaption {
     text-align: center;
     text-transform: uppercase;
-     margin-top: 10px;
+    margin-top: 10px;
 }
 
 .schedule {
@@ -296,19 +278,19 @@ details li {
     align-items: start;
 }
 
-#c1:checked ~ .p1,
-#c2:checked ~ .p2,
-#c3:checked ~ .p3,
-#c4:checked ~ .p4,
-#c5:checked ~ .p5 {
+#c1:checked ~ .ТОМ-ХҮН,
+#c2:checked ~ .ЗАЛУУС,
+#c3:checked ~ .ХҮҮХЭД,
+#c4:checked ~ .АХМАД-НАСТАН,
+#c5:checked ~ .0-3-НАС-ЭЭЖҮҮД {
     display: grid;
 }
 
-#c1:checked ~ .tabs [for="c1"],
-#c2:checked ~ .tabs [for="c2"],
-#c3:checked ~ .tabs [for="c3"],
-#c4:checked ~ .tabs [for="c4"],
-#c5:checked ~ .tabs [for="c5"] {
+#c1:checked ~ .tabs [for="ТОМ-ХҮН"],
+#c2:checked ~ .tabs [for="ЗАЛУУС"],
+#c3:checked ~ .tabs [for="ХҮҮХЭД"],
+#c4:checked ~ .tabs [for="АХМАД-НАСТАН"],
+#c5:checked ~ .tabs [for="0-3-НАС-ЭЭЖҮҮД"] {
     background: #8cff00;
     color: #000;
 }
