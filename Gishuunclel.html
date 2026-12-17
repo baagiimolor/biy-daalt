@@ -1,17 +1,3 @@
-None selected 
-
-Skip to content
-Using Gmail with screen readers
-Enable desktop notifications for Gmail.
-   OK  No thanks
-2 of 320
-(no subject)
-Inbox
-
-Molor Baagii
-10:41 AM (1 minute ago)
-to me
-
 <!DOCTYPE html>
 <html lang="mn">
 <head>
@@ -21,29 +7,36 @@ to me
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
+ <header>
+        <img src="images/logo.jpg" alt="FitZone">
+        <nav>
+            <a href="Home.html">НҮҮР</a>
+            <a href="Hotolbor.html">ХӨТӨЛБӨР</a>
+            <a href="Dasgaljuulgc.html">ДАСГАЛЖУУЛАГЧИД</a>
+            <a href="Gishuunclel.html" aria-current="page">ГИШҮҮНЧЛЭЛ</a>
+        </nav>
+    </header>
   <h1>Гишүүнчлэлийн <span>төрлүүд</span></h1>
 
   <div class="tabs">
-    <button class="tab active">Том хүн</button>
+    <button class="tab">Том хүн</button>
     <button class="tab">Залуус</button>
     <button class="tab">Хүүхэд</button>
     <button class="tab">Ахмад настан</button>
-    <button class="tab">0-3 нас зэвүүд</button>
+    <button class="tab">0-3 нас ээжүүд</button>
   </div>
 
   <section class="plans">
 
     <article class="plan popular">
-      <span class="badge">ХАМГИЙН ХЭМНЭЛТТЭЙ</span>
       <h2>1 жилийн эрх</h2>
       <p class="price">3,000,000<small>₮</small></p>
       <ul class="features">
         <li>Бүх заал</li>
-        <li>Зааваргүй</li>
+        <li>Зөвлөгөө</li>
         <li>Шүршүүр</li>
         <li>Саун</li>
-        <li>Иог унлуу</li>
+        <li>Иог үнэгүй</li>
       </ul>
       <a href="#" class="btn">Худалдаж авах</a>
     </article>
@@ -53,7 +46,7 @@ to me
       <p class="price">1,200,000<small>₮</small></p>
       <ul class="features">
         <li>Бүх заал</li>
-        <li>Зааваргүй</li>
+        <li>Зөвлөгөө</li>
         <li>Шүршүүр</li>
         <li>Саун</li>
       </ul>
@@ -65,7 +58,7 @@ to me
       <p class="price">600,000<small>₮</small></p>
       <ul class="features">
         <li>Бүх заал</li>
-        <li>Зааваргүй</li>
+        <li>Зөвлөгөө</li>
         <li>Шүршүүр</li>
       </ul>
       <a href="#" class="btn">Худалдаж авах</a>
@@ -76,21 +69,12 @@ to me
       <p class="price">250,000<small>₮</small></p>
       <ul class="features">
         <li>Бүх заал</li>
-        <li>Зааваргүй</li>
+        <li>Зөвлөгөө</li>
         <li>Шүршүүр</li>
       </ul>
       <a href="#" class="btn">Худалдаж авах</a>
     </article>
 
   </section>
-
-  <script>
-    document.querySelectorAll('.tab').forEach(tab => {
-      tab.addEventListener('click', () => {
-        document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
-        tab.classList.add('active');
-      });
-    });
-  </script>
 </body>
 </html>
