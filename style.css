@@ -1,3 +1,10 @@
+:root {
+    --accent: #8cff00;
+    --card: #000;
+    --line: #262626;
+    --muted: #a9aca3;
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -258,9 +265,22 @@ details li {
     margin-bottom: 8px;
 }
 
-.plans > input {
+main > h1 {
+    text-align: center;
+    font-size: clamp(24px, 4vw, 36px);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 12px 0 8px;
+}
+
+main > h1 span {
+    color: var(--accent);
+}
+
+.tab-radio {
     position: absolute;
     opacity: 0;
+    pointer-events: none;
 }
 
 .tabs {
@@ -268,131 +288,369 @@ details li {
     flex-wrap: wrap;
     gap: 10px;
     justify-content: center;
-    margin: 20px 0 22px;
+    margin: 28px 0 44px;
 }
 
-.plan-list {
-    display: none;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 24px;
-    align-items: start;
+.tabs label {
+    margin: 0;
+    transition: .2s;
+    user-select: none;
 }
 
-:root {
-  --bg: #0b0b0b;
-  --card: #141414;
-  --border: #262626;
-  --text: #f2f2f2;
-  --muted: #9a9a9a;
-  --accent: #a6ff00;
+.tabs label:hover {
+    color: var(--accent);
 }
 
-* { box-sizing: border-box; margin: 0; padding: 0; }
-
-body {
-  background: var(--bg);
-  color: var(--text);
-  font-family: "Inter", "Segoe UI", Arial, sans-serif;
-  padding: 48px 20px;
+#t-adult:checked  ~ .tabs label[for="t-adult"],
+#t-youth:checked  ~ .tabs label[for="t-youth"],
+#t-kids:checked   ~ .tabs label[for="t-kids"],
+#t-senior:checked ~ .tabs label[for="t-senior"],
+#t-baby:checked   ~ .tabs label[for="t-baby"] {
+    background: var(--accent);
+    color: #000;
 }
 
-h1 {
-  text-align: center;
-  font-size: clamp(24px, 4vw, 36px);
-  letter-spacing: 2px;
-  text-transform: uppercase;
+#t-adult:focus-visible  ~ .tabs label[for="t-adult"],
+#t-youth:focus-visible  ~ .tabs label[for="t-youth"],
+#t-kids:focus-visible   ~ .tabs label[for="t-kids"],
+#t-senior:focus-visible ~ .tabs label[for="t-senior"],
+#t-baby:focus-visible   ~ .tabs label[for="t-baby"] {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
 }
-h1 span { color: var(--accent); }
 
-/* Tabs */
-.tabs {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 10px;
-  margin: 28px 0 44px;
-}
-.tab {
-  background: transparent;
-  color: var(--muted);
-  border: 1px solid var(--border);
-  padding: 9px 18px;
-  border-radius: 999px;
-  font-size: 13px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: .2s;
-}
-.tab:hover { color: var(--text); border-color: var(--accent); }
-.tab.active { background: var(--accent); color: #000; border-color: var(--accent); }
-
-/* Cards */
 .plans {
-  max-width: 1100px;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 20px;
-}
-.plan {
-  position: relative;
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 20px;
-  padding: 28px 24px;
-  display: flex;
-  flex-direction: column;
-  transition: transform .25s, border-color .25s, box-shadow .25s;
-}
-.plan:hover {
-  transform: translateY(-6px);
-  border-color: var(--accent);
-  box-shadow: 0 12px 32px rgba(166, 255, 0, .12);
-}
-.plan.popular { border-color: var(--accent); }
-
-.badge {
-  position: absolute;
-  top: -12px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: var(--accent);
-  color: #000;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 1px;
-  padding: 4px 12px;
-  border-radius: 999px;
-  white-space: nowrap;
+    display: none;
+    max-width: 1100px;
+    margin: 0 auto;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 24px;
 }
 
-.plan h2 { font-size: 15px; color: var(--muted); font-weight: 600; margin-bottom: 10px; }
-.price { font-size: 34px; font-weight: 800; margin-bottom: 22px; }
-.price small { font-size: 16px; color: var(--accent); margin-left: 2px; }
-
-.features { list-style: none; margin-bottom: 28px; flex: 1; }
-.features li {
-  display: flex;
-  gap: 10px;
-  align-items: center;
-  padding: 8px 0;
-  font-size: 14px;
-  border-bottom: 1px solid var(--border);
+#t-adult:checked  ~ .panels .p-adult,
+#t-youth:checked  ~ .panels .p-youth,
+#t-kids:checked   ~ .panels .p-kids,
+#t-senior:checked ~ .panels .p-senior,
+#t-baby:checked   ~ .panels .p-baby {
+    display: grid;
 }
-.features li:last-child { border-bottom: none; }
-.features li::before { content: "✓"; color: var(--accent); font-weight: 800; }
 
-/* Button */
-.btn {
-  display: block;
-  text-align: center;
-  text-decoration: none;
-  padding: 13px;
-  border-radius: 12px;
-  font-weight: 700;
-  font-size: 14px;
-  color: var(--accent);
-  border: 1.5px solid var(--accent);
-  transition: .2s;
+.plans .plan {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 28px 24px;
+    animation: fadeUp .35s ease backwards;
+    transition: transform .25s, border-color .25s, box-shadow .25s;
 }
-.btn:hover, .popular .btn { background: var(--accent); color: #000; }
+
+.plans .plan:nth-child(2) { animation-delay: .05s; }
+.plans .plan:nth-child(3) { animation-delay: .1s; }
+.plans .plan:nth-child(4) { animation-delay: .15s; }
+
+.plans .plan:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent);
+    box-shadow: 0 12px 32px rgba(140, 255, 0, .14);
+}
+
+.plans .plan.popular {
+    border-color: var(--accent);
+}
+
+.plans .plan.popular::before {
+    content: "ХАМГИЙН ХЭМНЭЛТТЭЙ";
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--accent);
+    color: #000;
+    font-size: 11px;
+    font-weight: 800;
+    font-style: normal;
+    letter-spacing: 1px;
+    padding: 4px 12px;
+    border-radius: 99px;
+    white-space: nowrap;
+}
+
+.plans .plan h2 {
+    font-size: 15px;
+    color: var(--muted);
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.plans .price {
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 22px;
+}
+
+.plans .price small {
+    display: inline;
+    font-size: 16px;
+    color: var(--accent);
+    margin-left: 2px;
+}
+
+.plans .features {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 28px;
+    flex: 1;
+}
+
+.plans .features li {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 8px 0;
+    font-size: 14px;
+    border-bottom: 1px solid var(--line);
+}
+
+.plans .features li:last-child {
+    border-bottom: none;
+}
+
+.plans .features li::before {
+    content: "✓";
+    color: var(--accent);
+    font-weight: 800;
+}
+
+.plans .btn {
+    display: block;
+    text-align: center;
+    background: none;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: .2s;
+}
+
+.plans .btn {
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    transition: .3s ease;
+}
+
+.plans .btn:hover {
+    background: var(--accent);
+    color: #000;
+    box-shadow: 0 0 18px rgba(140, 255, 0, .45);
+}
+
+.plans .popular .btn:hover {
+    box-shadow: 0 0 18px rgba(140, 255, 0, .45);
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(14px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 760px) {
+    .tabs label {
+        padding: 8px 14px;
+        font-size: 12px;
+    }
+}
+
+h3 {
+    margin-bottom: 6px;
+}
+
+.card p {
+    margin-top: 10px;
+}
+
+.card .btn.line {
+    margin-left: 8px;
+}
+
+.done .btn {
+    margin-top: 6px;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 6px;
+    text-decoration: none;
+}
+
+.back:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1000px;
+    margin: 55px auto;
+}
+
+main > .title {
+    font-size: clamp(28px, 4vw, 38px);
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+main > .sub {
+    font-size: 15px;
+    margin-bottom: 45px;
+}
+
+
+.two {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: 25px;
+    align-items: stretch;
+}
+
+
+.two .card {
+    background: linear-gradient(145deg, #101410, #050505);
+    border: 1px solid #303a27;
+    border-radius: 22px;
+    padding: 35px;
+    transition: .3s ease;
+}
+
+.two .card:hover {
+    border-color: var(--accent);
+    box-shadow: 0 10px 35px rgba(140, 255, 0, .08);
+}
+
+.two form h3 {
+    font-size: 23px;
+    color: white;
+    margin-bottom: 28px;
+}
+
+.two form label {
+    display: block;
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 700;
+    margin: 20px 0 9px;
+    letter-spacing: .5px;
+}
+
+.two form input {
+    display: block;
+    width: 100%;
+    height: 50px;
+    padding: 0 16px;
+    background: #080a08;
+    border: 1px solid #383f32;
+    border-radius: 10px;
+    color: white;
+    font: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: .3s;
+}
+
+.two form input::placeholder {
+    color: #777;
+}
+
+.two form input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 12px rgba(140, 255, 0, .12);
+}
+
+.two form .btn {
+    display: block;
+    width: 100%;
+    height: 52px;
+    margin: 28px 0 14px;
+    background: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 12px;
+    color: #000;
+    font-size: 14px;
+    font-weight: 800;
+    transition: .3s;
+}
+
+.two form .btn:hover {
+    background: transparent;
+    color: var(--accent);
+    box-shadow: 0 0 20px rgba(140, 255, 0, .2);
+    transform: translateY(-2px);
+}
+
+.two form > small {
+    color: #858b7f;
+    text-align: center;
+    font-size: 11px;
+}
+
+.two aside {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.two aside::before {
+    content: "YOUR PLAN";
+    color: var(--accent);
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: 800;
+    margin-bottom: 22px;
+}
+
+.two aside > small {
+    color: #999;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.two aside h3 {
+    font-size: 27px;
+    margin: 12px 0;
+    color: white;
+}
+
+.two aside p {
+    color: #bbb;
+    font-size: 14px;
+    line-height: 2.3;
+}
+
+.two aside p b {
+    color: var(--accent);
+    font-size: 20px;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 28px;
+    color: #aaa;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.back:hover {
+    color: var(--accent);
+    transform: translateX(-5px);
+}
+
+@media (max-width: 760px) {
+    .done .btn.line {
+        margin: 12px 0 0;
+    }
+}

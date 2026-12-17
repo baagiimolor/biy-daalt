@@ -1,80 +1,266 @@
 <!DOCTYPE html>
 <html lang="mn">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Гишүүнчлэлийн төрлүүд</title>
+  <title>FitZone: Гишүүнчлэл</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
- <header>
-        <img src="images/logo.jpg" alt="FitZone">
-        <nav>
+    <header>
+        <img src="logo.png" alt="FitZone">
+            <nav>
             <a href="Home.html">НҮҮР</a>
             <a href="Hotolbor.html">ХӨТӨЛБӨР</a>
             <a href="Dasgaljuulgc.html">ДАСГАЛЖУУЛАГЧИД</a>
             <a href="Gishuunclel.html" aria-current="page">ГИШҮҮНЧЛЭЛ</a>
         </nav>
     </header>
-  <h1>Гишүүнчлэлийн <span>төрлүүд</span></h1>
-
-  <div class="tabs">
-    <button class="tab">Том хүн</button>
-    <button class="tab">Залуус</button>
-    <button class="tab">Хүүхэд</button>
-    <button class="tab">Ахмад настан</button>
-    <button class="tab">0-3 нас ээжүүд</button>
-  </div>
-
-  <section class="plans">
-
-    <article class="plan popular">
-      <h2>1 жилийн эрх</h2>
-      <p class="price">3,000,000<small>₮</small></p>
-      <ul class="features">
-        <li>Бүх заал</li>
-        <li>Зөвлөгөө</li>
-        <li>Шүршүүр</li>
-        <li>Саун</li>
-        <li>Иог үнэгүй</li>
-      </ul>
-      <a href="#" class="btn">Худалдаж авах</a>
-    </article>
-
-    <article class="plan">
-      <h2>6 сарын эрх</h2>
-      <p class="price">1,200,000<small>₮</small></p>
-      <ul class="features">
-        <li>Бүх заал</li>
-        <li>Зөвлөгөө</li>
-        <li>Шүршүүр</li>
-        <li>Саун</li>
-      </ul>
-      <a href="#" class="btn">Худалдаж авах</a>
-    </article>
-
-    <article class="plan">
-      <h2>3 сарын эрх</h2>
-      <p class="price">600,000<small>₮</small></p>
-      <ul class="features">
-        <li>Бүх заал</li>
-        <li>Зөвлөгөө</li>
-        <li>Шүршүүр</li>
-      </ul>
-      <a href="#" class="btn">Худалдаж авах</a>
-    </article>
-
-    <article class="plan">
-      <h2>1 сарын эрх</h2>
-      <p class="price">250,000<small>₮</small></p>
-      <ul class="features">
-        <li>Бүх заал</li>
-        <li>Зөвлөгөө</li>
-        <li>Шүршүүр</li>
-      </ul>
-      <a href="#" class="btn">Худалдаж авах</a>
-    </article>
-
-  </section>
+      <main>
+        <h1>Гишүүнчлэлийн <span>төрлүүд</span></h1>
+        <input type="radio" name="group" id="t-adult" class="tab-radio" checked>
+        <input type="radio" name="group" id="t-youth" class="tab-radio">
+        <input type="radio" name="group" id="t-kids" class="tab-radio">
+        <input type="radio" name="group" id="t-senior" class="tab-radio">
+        <input type="radio" name="group" id="t-baby" class="tab-radio">
+        <div class="tabs">
+            <label for="t-adult" class="tab">Том хүн</label>
+            <label for="t-youth" class="tab">Залуус</label>
+            <label for="t-kids" class="tab">Хүүхэд</label>
+            <label for="t-senior" class="tab">Ахмад настан</label>
+            <label for="t-baby" class="tab">0-3 нас ээжүүд</label>
+        </div>
+        <div class="panels">
+        <section class="plans p-adult">
+            <article class="plan popular">
+                <h2>1 жилийн эрх</h2>
+                <p class="price">3,000,000<small>₮</small></p>
+                <ul class="features">
+                    <li>Бүх заал</li>
+                    <li>Зөвлөгөө</li>
+                    <li>Шүршүүр</li>
+                    <li>Саун</li>
+                    <li>Иог үнэгүй</li>
+                </ul>
+                <a href="Burtgel.html" class="btn">Бүртгүүлэх</a>
+            </article>
+            <article class="plan">
+                <h2>6 сарын эрх</h2>
+                <p class="price">1,200,000<small>₮</small></p>
+                <ul class="features">
+                    <li>Бүх заал</li>
+                    <li>Зөвлөгөө</li>
+                    <li>Шүршүүр</li>
+                    <li>Саун</li>
+                </ul>
+                <a href="Burtgel.html" class="btn">Бүртгүүлэх</a>
+            </article>
+            <article class="plan">
+                <h2>3 сарын эрх</h2>
+                <p class="price">600,000<small>₮</small></p>
+                <ul class="features">
+                    <li>Бүх заал</li>
+                    <li>Зөвлөгөө</li>
+                    <li>Шүршүүр</li>
+                </ul>
+                <a href="Burtgel.html" class="btn">Бүртгүүлэх</a>
+            </article>
+            <article class="plan">
+                <h2>1 сарын эрх</h2>
+                <p class="price">250,000<small>₮</small></p>
+                <ul class="features">
+                    <li>Бүх заал</li>
+                    <li>Зөвлөгөө</li>
+                    <li>Шүршүүр</li>
+                </ul>Burtgel
+                <a href="Burtgel.html" class="btn">Бүртгүүлэх</a>
+            </article>
+        </section>
+        <section class="plans p-youth">
+            <article class="plan popular">
+                <h2>1 жилийн эрх</h2>
+                <p class="price">2,700,000<small>₮</small></p>
+                <ul class="features">
+                    <li>Бүх заал</li>
+                    <li>Зөвлөгөө</li>
+                    <li>Шүршүүр</li>
+                    <li>Саун</li>
+                    <li>Иог үнэгүй</li>
+                </ul>
+                <a href="Burtgel.html" class="btn">Бүртгүүлэх</a>
+            </article>
+            <article class="plan">
+                <h2>6 сарын эрх</h2>
+                <p class="price">1,200,000<small>₮</small></p>
+                <ul class="features">
+                    <li>Бүх заал</li>
+                    <li>Зөвлөгөө</li>
+                    <li>Шүршүүр</li>
+                    <li>Саун</li>
+                </ul>
+                <a href="Burtgel.html" class="btn">Бүртгүүлэх</a>
+            </article>
+            <article class="plan">
+                <h2>3 сарын эрх</h2>
+                <p class="price">600,000<small>₮</small></p>
+                <ul class="features">
+                    <li>Бүх заал</li>
+                    <li>Зөвлөгөө</li>
+                    <li>Шүршүүр</li>
+                    <li>Саун</li>
+                </ul>
+                <a href="Burtgel.htmlBurtgel" class="btn">Бүртгүүлэх</a>
+            </article>
+            <article class="plan">
+              <h2>1 сарын эрх</h2>
+              <p class="price">250,000<small>₮</small></p>
+              <ul class="features">
+                  <li>Бүх заал</li>
+                  <li>Зөвлөгөө</li>
+                  <li>Шүршүүр</li>
+              </ul>
+              <a href="Burtgel.htmlBurtgel" class="btn">Бүртгүүлэх</a>
+            </article>
+        </section>
+        <section class="plans p-kids">
+            <article class="plan popular">
+              <h2>1 жилийн эрх</h2>
+              <p class="price">1,200,000<small>₮</small></p>
+              <ul class="features">
+                  <li>Бүх заал</li>
+                  <li>Зөвлөгөө</li>
+                  <li>Шүршүүр</li>
+                  <li>Саун</li>
+                  <li>Иог үнэгүй</li>
+              </ul>
+              <a href="Burtgel.htmlBurtgel" class="btn">Бүртгүүлэх</a>
+            </article>
+            <article class="plan">
+              <h2>6 сарын эрх</h2>
+              <p class="price">600,000<small>₮</small></p>
+              <ul class="features">
+                  <li>Бүх заал</li>
+                  <li>Зөвлөгөө</li>
+                  <li>Шүршүүр</li>
+                  <li>Саун</li>
+              </ul>
+              <a href="Burtgel.htmlBurtgel" class="btn">Бүртгүүлэх</a>
+            </article>
+            <article class="plan">
+              <h2>3 сарын эрх</h2>
+              <p class="price">300,000<small>₮</small></p>
+              <ul class="features">
+                  <li>Бүх заал</li>
+                  <li>Зөвлөгөө</li>
+                  <li>Шүршүүр</li>
+                  <li>Саун</li>
+              </ul>
+              <a href="Burtgel.html" class="btn">Бүртгүүлэх</a>
+            </article>
+            <article class="plan">
+              <h2>1 сарын эрх</h2>
+              <p class="price">150,000<small>₮</small></p>
+              <ul class="features">
+                  <li>Бүх заал</li>
+                  <li>Зөвлөгөө</li>
+                  <li>Шүршүүр</li>
+              </ul>
+              <a href="Burtgel.html" class="btn">Бүртгүүлэх</a>
+            </article>
+        </section>
+        <section class="plans p-senior">
+            <article class="plan popular">
+              <h2>1 жилийн эрх</h2>
+              <p class="price">1,000,000<small>₮</small></p>
+              <ul class="features">
+                  <li>Бүх заал</li>
+                  <li>Зөвлөгөө</li>
+                  <li>Шүршүүр</li>
+                  <li>Саун</li>
+                  <li>Иог үнэгүй</li>
+              </ul>Burtgel
+              <a href="Burtgel.html" class="btn">Бүртгүүлэх</a>
+            </article>
+            <article class="plan">
+              <h2>6 сарын эрх</h2>
+              <p class="price">450,000<small>₮</small></p>
+              <ul class="features">
+                  <li>Бүх заал</li>
+                  <li>Зөвлөгөө</li>
+                  <li>Шүршүүр</li>
+                  <li>Саун</li>
+              </ul>
+              <a href="Burtgel.html" class="btn">Бүртгүүлэх</a>
+            </article>
+            <article class="plan">
+              <h2>3 сарын эрх</h2>
+              <p class="price">200,000<small>₮</small></p>
+              <ul class="features">
+                  <li>Бүх заал</li>
+                  <li>Зөвлөгөө</li>
+                  <li>Шүршүүр</li>
+                  <li>Саун</li>
+              </ul>
+              <a href="Burtgel.html" class="btn">Бүртгүүлэх</a>
+            </article>
+            <article class="plan">
+              <h2>1 сарын эрх</h2>
+              <p class="price">100,000<small>₮</small></p>
+              <ul class="features">
+                  <li>Бүх заал</li>
+                  <li>Зөвлөгөө</li>
+                  <li>Шүршүүр</li>
+              </ul>
+              <a href="Burtgel.html" class="btn">Бүртгүүлэх</a>
+            </article>
+        </section>
+        <section class="plans p-baby">
+            <article class="plan popular">
+              <h2>1 жилийн эрх</h2>
+              <p class="price">2,000,000<small>₮</small></p>
+              <ul class="features">
+                  <li>Бүх заал</li>
+                  <li>Зөвлөгөө</li>
+                  <li>Шүршүүр</li>
+                  <li>Саун</li>
+                  <li>Иог үнэгүй</li>
+              </ul>
+              <a href="Burtgel.html" class="btn">Бүртгүүлэх</a>
+            </article>
+            <article class="plan">
+              <h2>6 сарын эрх</h2>
+              <p class="price">1,000,000<small>₮</small></p>
+              <ul class="features">
+                  <li>Бүх заал</li>
+                  <li>Зөвлөгөө</li>
+                  <li>Шүршүүр</li>
+                  <li>Саун</li>
+              </ul>
+              <a href="Burtgel.html" class="btn">Бүртгүүлэх</a>
+            </article>
+            <article class="plan">
+              <h2>3 сарын эрх</h2>
+              <p class="price">540,000<small>₮</small></p>
+              <ul class="features">
+                  <li>Бүх заал</li>
+                  <li>Зөвлөгөө</li>
+                  <li>Шүршүүр</li>
+                  <li>Саун</li>
+              </ul>
+              <a href="Burtgel.html" class="btn">Бүртгүүлэх</a>
+            </article>
+            <article class="plan">
+              <h2>1 сарын эрх</h2>
+              <p class="price">180,000<small>₮</small></p>
+              <ul class="features">
+                  <li>Бүх заал</li>
+                  <li>Зөвлөгөө</li>
+                  <li>Шүршүүр</li>
+              </ul>
+              <a href="Burtgel.html" class="btn">Бүртгүүлэх</a>
+            </article>
+        </section>
+        </div>
+      </main>
 </body>
 </html>
