@@ -36,12 +36,18 @@ button:focus-visible {
 }
 
 header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
     gap: 12px;
-    padding: 18px 0;
+    padding: 18px 24px;
+    background: rgba(17, 17, 17, 0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #262626;
 }
 
 header img {
@@ -53,6 +59,8 @@ nav {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
+    transition: background 0.8s ease 0.8s;
+    background: transparent;
 }
 
 nav a,
@@ -66,9 +74,12 @@ nav a,
     cursor: pointer;
 }
 
-nav a[aria-current="page"] {
+nav a:hover {
     background: #8cff00;
     color: #000;
+    border-color: #8cff00;
+    transform: translateY(-3);
+    box-shadow: 0 0 18px rgba(140, 255, 0, 0.3);
 }
 
 .title {
@@ -605,8 +616,7 @@ main > .sub {
 }
 
 .two aside::before {
-    content: "YOUR PLAN";
-    color: var(--accent);
+    color: white8q;
     font-size: 10px;
     letter-spacing: 3px;
     font-weight: 800;
